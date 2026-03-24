@@ -20,17 +20,17 @@ The platform also includes an admin dashboard for managing users, products, and 
 ## 📸 Screenshots
 
 
-<img src="static/1.png" width="800"/>
+<img src="static/images/1.png" width="800"/>
 
 
-<img src="static/2.png" width="800"/>
+<img src="static/images/2.png" width="800"/>
 
 
-<img src="static/3.png" width="800"/>
+<img src="static/images/3.png" width="800"/>
 
-<img src="static/5.png" width="800"/>
+<img src="static/images/5.png" width="800"/>
 
-<img src="static/6.png" width="800"/>
+<img src="static/images/6.png" width="800"/>
 
 ---
 
